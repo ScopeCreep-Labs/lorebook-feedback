@@ -1,0 +1,26 @@
+name: Request a feature
+description: Suggest a specific improvement to Lorebook.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This request is public.** Use invented names and examples. Keep private lore and account details out of your post.
+  - type: textarea
+    id: need
+    attributes:
+      label: What would you like to do, and why?
+      placeholder: During a session I often need to return to the same three places without losing my search.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: How could Lorebook help?
+      placeholder: Let me pin a few entries while I browse.
+    validations:
+      required: true
+  - type: textarea
+    id: workaround
+    attributes:
+      label: How do you handle this today?
