@@ -1,5 +1,11 @@
 blank_issues_enabled: false
 contact_links:
   - name: Security or privacy concern
-    url: https://github.com/ScopeCreep-Labs/lorebook-feedback/security/policy
-    about: Keep sensitive details out of public issues. Read how to report privately.
+    url: https://github.com/ScopeCreep-Labs/lorebook-feedback/security/advisories/new
+    about: Report sensitive details privately to maintainers.
+  - name: Ask a question
+    url: https://github.com/ScopeCreep-Labs/lorebook-feedback/discussions/categories/q-a
+    about: Get help using Lorebook from the community.
+  - name: Discuss an idea
+    url: https://github.com/ScopeCreep-Labs/lorebook-feedback/discussions/categories/ideas
+    about: Explore a suggestion before making a feature request.
