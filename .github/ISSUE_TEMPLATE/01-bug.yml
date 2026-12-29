@@ -1,0 +1,37 @@
+name: Report a bug
+description: Something broke or gave an unexpected result.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This report is public.** Use fictional examples and remove private details from screenshots. For unintended access or exposed data, [report privately](https://github.com/ScopeCreep-Labs/lorebook-feedback/security/policy).
+  - type: textarea
+    id: steps
+    attributes:
+      label: What did you do?
+      description: List the steps in order, starting with the screen you were on.
+      placeholder: |
+        1. Open the entries list.
+        2. Filter by location.
+        3. Search for River.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened?
+      description: Include any error message with identifying details removed.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Browser and device
+      placeholder: Safari on iPhone, Firefox on Windows, etc.
